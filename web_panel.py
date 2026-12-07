@@ -1,4 +1,4 @@
-"""Auto Image Publisher · 本地自动上架 Web 控制台（仅本机 127.0.0.1 访问，零第三方依赖）。"""
+"""Gallery Agent · 本地自动上架 Web 控制台（仅本机 127.0.0.1 访问，零第三方依赖）。"""
 
 import argparse
 import json
@@ -18,7 +18,7 @@ HTML_PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Auto Image Publisher · 本地自动上架控制台</title>
+<title>Gallery Agent · 本地自动上架控制台</title>
 <style>
   :root {
     --bg: #f3f6fb;
@@ -84,7 +84,7 @@ HTML_PAGE = """<!doctype html>
 <div class="wrap">
   <header>
     <div>
-      <h1>Auto Image Publisher · 本地自动上架控制台</h1>
+      <h1>Gallery Agent · 本地自动上架控制台</h1>
       <div class="sub" id="sys-info">正在加载状态...</div>
     </div>
     <div class="toolbar">

@@ -1,6 +1,6 @@
-# Auto Image Publisher (`auto-image-publisher`)
+# Gallery Agent (`gallery-agent`)
 
-[![CI](https://github.com/keco0721/auto-image-publisher/actions/workflows/ci.yml/badge.svg)](https://github.com/keco0721/auto-image-publisher/actions/workflows/ci.yml)
+[![CI](https://github.com/keco0721/gallery-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/keco0721/gallery-agent/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -47,7 +47,7 @@ flowchart LR
 ## 目录结构
 
 ```text
-auto-image-publisher/
+gallery-agent/
 ├── image_agent.py            # 核心守护进程与 CLI（监听、去重、AI 识图质检、发布状态机、评论巡检）
 ├── web_panel.py              # 本地可视化 Web 控制台（http://127.0.0.1:8765，仅标准库）
 ├── local_vision.py           # 可选的本机离线视觉模型子进程（Qwen2.5-VL）
@@ -71,8 +71,8 @@ auto-image-publisher/
 需要 **Python 3.10+**（推荐 Python 3.12）。核心程序仅使用 Python 标准库，建议安装 `Pillow` 以启用识图前内存缩图优化：
 
 ```bash
-git clone https://github.com/keco0721/auto-image-publisher.git
-cd auto-image-publisher
+git clone https://github.com/keco0721/gallery-agent.git
+cd gallery-agent
 pip install -r requirements.txt
 ```
 

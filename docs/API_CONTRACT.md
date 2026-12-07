@@ -1,6 +1,6 @@
 # 网站后端接口对接协议（Backend API Contract）
 
-`auto-image-publisher` 采用**原图二进制直传 + 请求头携带 URL-encoded JSON 元数据**的轻量 HTTP 协议，不依赖特定后端语言或对象存储 SDK。你的图库 / 内容管理网站只需实现以下接口即可无缝接入。
+`gallery-agent` 采用**原图二进制直传 + 请求头携带 URL-encoded JSON 元数据**的轻量 HTTP 协议，不依赖特定后端语言或对象存储 SDK。你的图库 / 内容管理网站只需实现以下接口即可无缝接入。
 
 ---
 
