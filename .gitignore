@@ -1,0 +1,27 @@
+# 本地密钥与个人运行配置（克隆后请从 *.example.* 复制创建）
+.env
+.env.*
+!.env.example
+config.json
+characters.json
+deploy-*.ps1
+
+# 运行期状态、SQLite 队列与本地图片工作目录
+运行记录/
+待投稿/
+已投稿/
+待复核/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.lock
+
+# Python 缓存、虚拟环境与本地归档包
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.zip
+.DS_Store
+Thumbs.db

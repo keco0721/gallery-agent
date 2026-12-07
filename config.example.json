@@ -1,0 +1,28 @@
+{
+  "inbox": "待投稿",
+  "archive_dir": "已投稿",
+  "review_dir": "待复核",
+  "state_dir": "运行记录",
+  "site_origin": "https://gallery.example.com",
+  "publish_mode": "submission",
+  "contributor": "YourName",
+  "rights_confirmed": false,
+  "categories": ["角色", "壁纸", "风景", "其他"],
+  "default_category": "角色",
+  "poll_seconds": 5,
+  "settle_seconds": 10,
+  "publish_interval_seconds": 0,
+  "quality_check": true,
+  "character_glossary": "characters.json",
+  "comment_moderation": {
+    "enabled": true,
+    "poll_seconds": 30,
+    "auto_hide_spam": true,
+    "rules": "正常交流、夸图、许愿、日常闲聊均放行；明显广告引流、涉黄涉政、人身攻击辱骂、刷屏乱码一律拦截隐藏；无法把握的留给人工审核。"
+  },
+  "vision_mode": "doubao",
+  "ai_endpoint": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+  "ai_model": "ep-请填写你的视觉接入点ID",
+  "ai_json_mode": false,
+  "site_rules": "能明确辨认角色和所属作品时一并填出；不确定的角色保持 character 与 series 为空。"
+}

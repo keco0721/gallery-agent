@@ -1,0 +1,6 @@
+# 推荐安装：用于向云端视觉模型发送请求前在内存缩放图片以节省带宽与 Token（不影响原图二进制直传）
+Pillow>=10.0.0
+
+# 可选依赖：仅当 config.json 中 vision_mode 设为 "local"（使用本机 Qwen2.5-VL 离线识别）时需要
+# torch>=2.2.0
+# transformers>=4.45.0
